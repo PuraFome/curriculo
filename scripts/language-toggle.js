@@ -32,7 +32,7 @@ const translations = {
     // University / education
     'university': 'UTFPR - Universidade Tecnológica Federal do Paraná',
     'courses-title': 'Cursos na Alura',
-    'professional-profile-text': 'Engenheiro de Software com experiência em desenvolvimento web, front-end e back-end. Comunicativo, pontual e criativo, com forte capacidade de resolver problemas. Adaptável a mudanças, com espírito de equipe, rápido aprendizado e participação ativa. Extrovertido e proativo, apaixonado por tecnologia e inovação, sempre buscando aprender novas habilidades e contribuir de maneira eficaz para projetos desafiadores e o sucesso da equipe.',
+    'professional-profile-text': 'Estudante de Engenharia de Software com experiência em desenvolvimento web, front-end e back-end. Comunicativo, pontual e criativo, com forte capacidade de resolver problemas. Adaptável a mudanças, com espírito de equipe, rápido aprendizado e participação ativa. Extrovertido e proativo, apaixonado por tecnologia e inovação, sempre buscando aprender novas habilidades e contribuir de maneira eficaz para projetos desafiadores e o sucesso da equipe.',
     'degree': 'Graduação em Engenharia de Software - em andamento',
 
     // Projects
@@ -129,7 +129,7 @@ const translations = {
     // University / education
     'university': 'UTFPR - Federal University of Technology - Paraná',
     'courses-title': 'Courses at Alura',
-    'professional-profile-text': 'Software Engineer with experience in web development, front-end and back-end. Communicative, punctual, and creative, with strong problem-solving skills. Adaptable to changes, with team spirit, quick learning, and active participation. Extroverted and proactive, passionate about technology and innovation, always seeking to learn new skills and contribute effectively to challenging projects and team success.',
+    'professional-profile-text': 'Software Engineering Student with experience in web development, front-end and back-end. Communicative, punctual, and creative, with strong problem-solving skills. Adaptable to changes, with team spirit, quick learning, and active participation. Extroverted and proactive, passionate about technology and innovation, always seeking to learn new skills and contribute effectively to challenging projects and team success.',
     'degree': 'Bachelor\'s Degree in Software Engineering - in progress',
 
     // Projects
@@ -226,7 +226,7 @@ const translations = {
     // University / education
     'university': 'UTFPR - Universidad Tecnológica Federal de Paraná',
     'courses-title': 'Cursos en Alura',
-    'professional-profile-text': 'Ingeniero de Software con experiencia en desarrollo web, front-end y back-end. Comunicativo, puntual y creativo, con una gran capacidad para resolver problemas. Adaptable a los cambios, con espíritu de equipo, aprendizaje rápido y participación activa. Extrovertido y proactivo, apasionado por la tecnología y la innovación, siempre buscando aprender nuevas habilidades y contribuir de manera efectiva a proyectos desafiantes y al éxito del equipo.',
+    'professional-profile-text': 'Estudiante de Ingeniería de Software con experiencia en desarrollo web, front-end y back-end. Comunicativo, puntual y creativo, con una gran capacidad para resolver problemas. Adaptable a los cambios, con espíritu de equipo, aprendizaje rápido y participación activa. Extrovertido y proactivo, apasionado por la tecnología y la innovación, siempre buscando aprender nuevas habilidades y contribuir de manera efectiva a proyectos desafiantes y al éxito del equipo.',
     'degree': 'Graduación en Ingeniería de Software - en curso',
 
     // Projects
