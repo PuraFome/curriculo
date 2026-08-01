@@ -12,8 +12,11 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) {
+    if (savedTheme !== null) {
         applyTheme(savedTheme);
+    } else {
+        const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        applyTheme(systemPrefersDark ? 'dark-mode' : '');
     }
 
     themeToggle.addEventListener('click', () => {

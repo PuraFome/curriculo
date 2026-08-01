@@ -249,6 +249,11 @@ section:last-of-type {
   border-radius: 2px;
 }
 
+#language-select option {
+  background: #ffffff;
+  color: #212121;
+}
+
 body.dark-mode #language-select {
   background: #1e1e1e;
   border-color: #555;
