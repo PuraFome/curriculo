@@ -97,7 +97,7 @@
   }
 
   /* === CONTATO EM 2 COLUNAS === */
-  section:nth-of-type(2) ul {
+  #contact ul {
     display: grid !important;
     grid-template-columns: 1fr 1fr !important;
     gap: 2px 12px !important;
@@ -202,16 +202,6 @@
   .experience-bullets li {
     font-size: 8.5pt !important;
     margin: 1px 0 !important;
-  }
-
-  /* === PROJETOS COMPACTOS === */
-  #projects-title + ul li {
-    font-size: 8.5pt !important;
-    margin: 2px 0 !important;
-  }
-
-  #projects-title + ul li a {
-    font-size: 9pt !important;
   }
 
   /* === EDUCATION COMPACTA === */

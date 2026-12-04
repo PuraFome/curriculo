@@ -2,20 +2,18 @@
 
 [![Status](https://img.shields.io/badge/status-em%20desenvolvimento-green)](https://purafome.github.io/curriculo/)
 
-![Screenshot](figs/screenshot.png)
-
 ---
 
 ## 🇧🇷 Português
 
 ### Sobre o Projeto
 
-Currículo online desenvolvido com HTML, CSS e JavaScript puros -- sem frameworks ou dependências externas. Hospedado no GitHub Pages.
+Currículo online desenvolvido com HTML, CSS e JavaScript vanilla, sem etapa de build ou framework JavaScript. Hospedado no GitHub Pages.
 
 ### Funcionalidades
 
 - 🌙 Alternar tema claro/escuro
-- 🌐 Alternar idioma português/inglês
+- 🌐 Alternar entre português, inglês e espanhol
 - 🖨️ Exportar para PDF (impressão)
 - 📱 Layout responsivo
 
@@ -25,7 +23,7 @@ Currículo online desenvolvido com HTML, CSS e JavaScript puros -- sem framework
 
 ### Status do Projeto
 
-🚧 Em desenvolvimento -- melhorias contínuas de conteúdo e design.
+Projetos pessoais temporariamente omitidos enquanto os projetos de portfólio são selecionados.
 
 ### Acesso
 
@@ -37,12 +35,12 @@ Currículo online desenvolvido com HTML, CSS e JavaScript puros -- sem framework
 
 ### About the Project
 
-Online resume built with pure HTML, CSS, and JavaScript -- no frameworks or external dependencies. Hosted on GitHub Pages.
+Online resume built with HTML, CSS, and vanilla JavaScript, without a build step or JavaScript framework. Hosted on GitHub Pages.
 
 ### Features
 
 - 🌙 Dark/light theme toggle
-- 🌐 Portuguese/English language toggle
+- 🌐 Portuguese, English, and Spanish language toggle
 - 🖨️ Export to PDF (print)
 - 📱 Responsive layout
 
@@ -52,7 +50,7 @@ Online resume built with pure HTML, CSS, and JavaScript -- no frameworks or exte
 
 ### Project Status
 
-🚧 In development -- continuous content and design improvements.
+Personal projects are temporarily omitted while portfolio projects are being selected.
 
 ### Live Demo
 

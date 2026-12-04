@@ -2,8 +2,9 @@
 <html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
-    <title>José Samuel Pereira</title>
+    <title>José Samuel Pereira - Currículo</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Currículo de José Samuel Pereira, desenvolvedor full stack com experiência em desenvolvimento web, Java, Angular e PostgreSQL." />
     <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
     <link
       rel="stylesheet"
@@ -22,7 +23,7 @@
   <body>
     <header>
       <div class="toggle-buttons">
-        <button id="theme-toggle">🌙</button>
+        <button id="theme-toggle" aria-label="Alternar tema claro e escuro">🌙</button>
         <div class="language-selector">
           <img id="language-icon" src="icons/flag_pt.png" alt="Português" width="24" height="16" />
           <select id="language-select" aria-label="Select language / Selecionar idioma">
@@ -31,28 +32,17 @@
             <option value="es" id="lang-opt-es">Español</option>
           </select>
         </div>
-        <button id="export-pdf" title="Exportar PDF" onclick="window.print()">
+        <button id="export-pdf" title="Exportar PDF" aria-label="Exportar currículo em PDF" onclick="window.print()">
           <span class="material-icons-outlined">picture_as_pdf</span>
         </button>
       </div>
       <h1 id="name">José Samuel Pereira</h1>
+      <p class="headline" id="headline">Desenvolvedor Full Stack | Engenharia de Software</p>
       <figure>
-        <img src="figs/foto_perfil.jpg" alt="Foto de perfil" width="100" />
+        <img src="figs/foto_perfil.jpg" alt="Foto de José Samuel Pereira" width="100" />
       </figure>
     </header>
-    <section>
-      <h2 id="personal-info-title">Informações Pessoais</h2>
-      <ul class="padding-left">
-        <li id="age">Idade: 26 anos</li>
-        <li id="city">Cidade: Cornélio Procópio, Paraná</li>
-        <li id="nationality">Nacionalidade: Brasil</li>
-        <li id="languages">
-          Idiomas: Português (Nativo), Inglês (Intermediário)
-        </li>
-        <li id="hobbies">Hobbies e Interesses: Leitura, Adestramento Canino</li>
-      </ul>
-    </section>
-    <section>
+    <section id="contact">
       <h2 id="contact-title">Contato</h2>
       <ul class="padding-left">
         <li class="contact-item">
@@ -62,6 +52,7 @@
             href="mailto:josesamuel@alunos.utfpr.edu.br"
             title="Email"
             target="_blank"
+            rel="noopener noreferrer"
             >josesamuel@alunos.utfpr.edu.br</a
           >
         </li>
@@ -72,20 +63,16 @@
             href="https://www.linkedin.com/in/jos%C3%A9-samuel-pereira-6890a9247/"
             title="Linkedin"
             target="_blank"
+            rel="noopener noreferrer"
             >linkedin.com/in/jose-samuel</a
           >
         </li>
         <li class="contact-item">
           <span class="material-icons-outlined">terminal</span>
           <p id="github-label">GitHub:</p>
-          <a href="https://github.com/PuraFome" title="Github" target="_blank"
+          <a href="https://github.com/PuraFome" title="GitHub" target="_blank" rel="noopener noreferrer"
             >github.com/PuraFome</a
           >
-        </li>
-        <li class="contact-item">
-          <span class="material-icons-outlined">language</span>
-          <p id="portfolio-label">Portfólio:</p>
-          <a href="https://purafome.github.io/curriculo/" title="Currículo Online" target="_blank" id="portfolio-link">Currículo Online</a>
         </li>
         <li class="contact-item">
           <span class="material-icons-outlined">call</span>
@@ -95,6 +82,7 @@
             href="https://wa.me/5544984575871"
             title="WhatsApp"
             target="_blank"
+            rel="noopener noreferrer"
             >(44) 98457-5871</a
           >
         </li>
@@ -102,18 +90,44 @@
     </section>
     <section>
       <h2 id="professional-profile-title">Perfil Profissional</h2>
-      <p class="padding-left" id="professional-profile-text">
-        Estudante de Engenharia de Software com experiência em desenvolvimento
-        web, front-end e back-end. Comunicativo, pontual e criativo, com forte
-        capacidade de resolver problemas. Adaptável a mudanças, com espírito de
-        equipe, rápido aprendizado e participação ativa. Extrovertido e
-        proativo, apaixonado por tecnologia e inovação, sempre buscando aprender
-        novas habilidades e contribuir de maneira eficaz para projetos
-        desafiadores e o sucesso da equipe.
-      </p>
+      <p class="padding-left" id="professional-profile-text">Desenvolvedor full stack e estudante de Engenharia de Software, com experiência profissional em aplicações web, APIs REST e bancos de dados relacionais. Atua com Angular, Java/Spring Boot e PostgreSQL, com passagem por desenvolvimento de sistemas e suporte a banco de dados.</p>
+    </section>
+    <section id="experience">
+      <h2 id="experience-title">Experiência</h2>
+      <div class="experience-item">
+        <div class="experience-header">
+          <span class="job-title" id="job-fullstack-title">Desenvolvedor Full Stack</span>
+          <span class="job-date" id="job-fullstack-date">Set 2022 – Set 2023</span>
+        </div>
+        <div class="experience-company"><span class="company-name" id="job-fullstack-company">Tributech</span></div>
+        <ul class="experience-bullets">
+          <li id="exp-fs-1">Levantou requisitos, modelou soluções, implementou e manteve sistemas ao longo do ciclo de desenvolvimento.</li>
+          <li id="exp-fs-2">Desenvolveu aplicações full stack com Angular, Java/Spring Boot e PostgreSQL.</li>
+          <li id="exp-fs-3">Integra APIs REST para comunicação entre sistemas internos e externos.</li>
+          <li id="exp-fs-4">Definiu padrões de código e diretrizes técnicas para novos projetos.</li>
+        </ul>
+      </div>
+      <div class="experience-item">
+        <div class="experience-header"><span class="job-title" id="job-support-title">Suporte de Banco de Dados</span><span class="job-date" id="job-support-date">Mar 2022 – Set 2022</span></div>
+        <div class="experience-company"><span class="company-name" id="job-support-company">Tributech</span></div>
+        <ul class="experience-bullets">
+          <li id="exp-sup-1">Monitorou e resolveu chamados técnicos relacionados a banco de dados.</li>
+          <li id="exp-sup-2">Analisou e otimizou consultas PostgreSQL usadas na extração de relatórios.</li>
+          <li id="exp-sup-3">Preparou ambientes de trabalho para as operações da equipe de engenharia.</li>
+        </ul>
+      </div>
+      <div class="experience-item">
+        <div class="experience-header"><span class="job-title" id="job-intern-title">Estagiário de Tecnologia</span><span class="job-date" id="job-intern-date">Jan 2022 – Mar 2022</span></div>
+        <div class="experience-company"><span class="company-name" id="job-intern-company">Tributech</span></div>
+        <ul class="experience-bullets">
+          <li id="exp-int-1">Prestou suporte aos softwares internos e preparou ambientes de trabalho.</li>
+          <li id="exp-int-2">Escreveu consultas PostgreSQL para extração de dados.</li>
+          <li id="exp-int-3">Promovido à equipe de Banco de Dados após dois meses de estágio.</li>
+        </ul>
+      </div>
     </section>
     <section id="skills">
-      <h2 id="skills-title">Habilidades</h2>
+      <h2 id="skills-title">Competências técnicas</h2>
 
       <div class="skill-category">
         <h3 class="skill-category-title">
@@ -146,7 +160,7 @@
             <span id="skill-lang-cpp">C++</span>
           </li>
           <li class="skill-item">
-            <img src="icons/sqlite.svg" alt="SQL" width="24" />
+          <img src="icons/database.png" alt="Banco de dados" width="24" />
             <span id="skill-lang-sql">SQL</span>
           </li>
         </ul>
@@ -221,7 +235,7 @@
             <span id="skill-infra-linux">Linux</span>
           </li>
           <li class="skill-item">
-            <img src="icons/postgre.png" alt="Jasper" width="24" />
+          <img src="icons/category-infra.svg" alt="Ferramenta" width="24" />
             <span id="skill-infra-jasper">Jasper</span>
           </li>
         </ul>
@@ -296,89 +310,6 @@
           </div>
         </div>
       </dl>
-    </section>
-    <section id="experience">
-      <h2 id="experience-title">Experiência</h2>
-      <div class="experience-item">
-        <div class="experience-header">
-          <span class="job-title" id="job-fullstack-title">Programador Full Stack</span>
-          <span class="job-date" id="job-fullstack-date">Set 2022 – Set 2023</span>
-        </div>
-        <div class="experience-company">
-          <span class="company-name" id="job-fullstack-company">Tributech</span>
-        </div>
-        <ul class="experience-bullets" id="job-fullstack-bullets">
-          <li id="exp-fs-1">Responsável pelo ciclo completo de desenvolvimento: levantamento de requisitos, modelagem arquitetural, implementação e manutenção contínua de sistemas</li>
-          <li id="exp-fs-2">Desenvolvimento full stack com Angular (front-end), Java/Spring Boot (back-end) e PostgreSQL (banco de dados)</li>
-          <li id="exp-fs-3">Integração de APIs RESTful para comunicação eficiente entre sistemas internos e externos</li>
-          <li id="exp-fs-4">Definição de padrões de código, boas práticas e arquitetura técnica para novos projetos</li>
-        </ul>
-      </div>
-      <div class="experience-item">
-        <div class="experience-header">
-          <span class="job-title" id="job-support-title">Suporte de Banco de Dados</span>
-          <span class="job-date" id="job-support-date">Mar 2022 – Set 2022</span>
-        </div>
-        <div class="experience-company">
-          <span class="company-name" id="job-support-company">Tributech</span>
-        </div>
-        <ul class="experience-bullets" id="job-support-bullets">
-          <li id="exp-sup-1">Monitoramento ativo e resolução de chamados técnicos, garantindo alta disponibilidade dos dados</li>
-          <li id="exp-sup-2">Otimização de consultas complexas em PostgreSQL para performance em extração de relatórios</li>
-          <li id="exp-sup-3">Configuração e preparação de ambientes de trabalho para operações da equipe de engenharia</li>
-        </ul>
-      </div>
-      <div class="experience-item">
-        <div class="experience-header">
-          <span class="job-title" id="job-intern-title">Estagiário de Tecnologia</span>
-          <span class="job-date" id="job-intern-date">Jan 2022 – Mar 2022</span>
-        </div>
-        <div class="experience-company">
-          <span class="company-name" id="job-intern-company">Tributech</span>
-        </div>
-        <ul class="experience-bullets" id="job-intern-bullets">
-          <li id="exp-int-1">Suporte técnico aos softwares internos e preparação de ambientes de trabalho</li>
-          <li id="exp-int-2">Criação e execução de queries PostgreSQL para extração de dados estratégicos</li>
-          <li id="exp-int-3">Promovido em apenas 2 meses à equipe de Banco de Dados devido à proatividade</li>
-        </ul>
-      </div>
-    </section>
-    <section>
-      <h2 id="projects-title">Projetos</h2>
-      <ul class="padding-left">
-        <li>
-          <a
-            href="https://github.com/PuraFome/educacao_livre"
-            target="_blank"
-            id="project-educacao-livre"
-            >Educação Livre</a
-          ><span id="project-educacao-livre-desc" class="project-desc"></span>
-        </li>
-        <li>
-          <a
-            href="https://github.com/PuraFome/email_bot"
-            target="_blank"
-            id="project-email-bot"
-            >Email Bot</a
-          ><span id="project-email-bot-desc" class="project-desc"></span>
-        </li>
-        <li>
-          <a
-            href="https://github.com/ErickCelestino/Workspaces"
-            target="_blank"
-            id="project-workspaces"
-            >Workspaces</a
-          ><span id="project-workspaces-desc" class="project-desc"></span>
-        </li>
-        <li>
-          <a
-            href="https://github.com/ErickCelestino/PurePages"
-            target="_blank"
-            id="project-purepages"
-            >PurePages</a
-          ><span id="project-purepages-desc" class="project-desc"></span>
-        </li>
-      </ul>
     </section>
     <footer>
       <p id="footer-text">

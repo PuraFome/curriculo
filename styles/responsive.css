@@ -27,12 +27,12 @@
   }
 
   /* Unified horizontal rhythm: every content block shares the same 16px inset */
-  .padding-left {
-    padding: 0 16px;
+  section h2 {
+    padding-left: 0;
   }
 
-  section h2 {
-    padding-left: 16px;
+  section {
+    padding: 8px 16px;
   }
 
   /* Comfortable vertical rhythm between sections */
@@ -78,7 +78,7 @@
 
   /* Experience: stack header fields, let dates wrap */
   .experience-item {
-    padding: 0 16px;
+    padding: 0;
   }
 
   .experience-header {
