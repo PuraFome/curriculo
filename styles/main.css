@@ -438,6 +438,36 @@ body.dark-mode .experience-item + .experience-item {
   font-size: 10pt;
 }
 
+.portfolio-item {
+  margin: 0 0 0 3%;
+  padding-left: 14px;
+  border-left: 3px solid #1A237E;
+  page-break-inside: avoid;
+}
+
+.portfolio-item h3 {
+  margin: 0 0 6px;
+  color: #1A237E;
+  font-size: 1.05em;
+}
+
+.portfolio-item p {
+  margin: 0 0 6px;
+}
+
+.portfolio-item a {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+body.dark-mode .portfolio-item {
+  border-left-color: #7986CB;
+}
+
+body.dark-mode .portfolio-item h3 {
+  color: #9FA8DA;
+}
+
 #contact .padding-left {
   display: flex;
   flex-wrap: wrap;

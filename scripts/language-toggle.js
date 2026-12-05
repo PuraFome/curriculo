@@ -13,6 +13,10 @@ const translations = {
     'skills-title': 'Competências técnicas',
     'education-title': 'Educação',
     'experience-title': 'Experiência',
+    'portfolio-title': 'Portfólio',
+    'portfolio-name': 'Portfólio de projetos de software',
+    'portfolio-description': 'Catálogo visual dos meus projetos, com capturas de tela, tecnologias, demonstrações e links para o código-fonte.',
+    'portfolio-link': 'Acessar portfólio: purafome.github.io/Meu-Portifolio/',
 
     // Contact
     'email-label': 'Email:',
@@ -92,6 +96,10 @@ const translations = {
     'skills-title': 'Technical Skills',
     'education-title': 'Education',
     'experience-title': 'Experience',
+    'portfolio-title': 'Portfolio',
+    'portfolio-name': 'Software Project Portfolio',
+    'portfolio-description': 'Visual catalog of my projects, with screenshots, technologies, live demos, and source code links.',
+    'portfolio-link': 'View portfolio: purafome.github.io/Meu-Portifolio/',
 
     // Contact
     'email-label': 'Email:',
@@ -171,6 +179,10 @@ const translations = {
     'skills-title': 'Competencias técnicas',
     'education-title': 'Educación',
     'experience-title': 'Experiencia',
+    'portfolio-title': 'Portafolio',
+    'portfolio-name': 'Portafolio de proyectos de software',
+    'portfolio-description': 'Catálogo visual de mis proyectos, con capturas de pantalla, tecnologías, demostraciones y enlaces al código fuente.',
+    'portfolio-link': 'Ver portafolio: purafome.github.io/Meu-Portifolio/',
 
     // Contact
     'email-label': 'Email:',
@@ -243,6 +255,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const TEXT_IDS = [
     'name', 'headline', 'contact-title', 'professional-profile-title',
     'skills-title', 'education-title', 'experience-title',
+    'portfolio-title', 'portfolio-name', 'portfolio-description', 'portfolio-link',
     'email-label', 'linkedin-label', 'github-label', 'whatsapp-label', 'fone-number',
     'university', 'courses-title', 'degree', 'math-degree', 'math-status',
     'professional-profile-text',

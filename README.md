@@ -23,7 +23,7 @@ Currículo online desenvolvido com HTML, CSS e JavaScript vanilla, sem etapa de 
 
 ### Status do Projeto
 
-Projetos pessoais temporariamente omitidos enquanto os projetos de portfólio são selecionados.
+A seção **Portfólio** do currículo direciona ao catálogo online com os projetos selecionados, capturas de tela, tecnologias e links para demonstrações e código.
 
 ### Acesso
 
@@ -50,7 +50,7 @@ Online resume built with HTML, CSS, and vanilla JavaScript, without a build step
 
 ### Project Status
 
-Personal projects are temporarily omitted while portfolio projects are being selected.
+The resume's **Portfolio** section links to the online catalog of selected projects, screenshots, technologies, demos, and source code.
 
 ### Live Demo
 
